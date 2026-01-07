@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">驾舱一体（VLVCA）原生多模模型与智能体：中文教程（大纲）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第1章：问题定义与KPI——“安全省钱地完成任务”</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第2章：场景与需求——从“模糊可变”到可执行规格 (chapter2.md)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第3章：多层快慢系统的自发分层——事件驱动与增量慢系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第4章：VLVCA范式总览——VLA规划 × VCA执行</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第5章：统一多模文档智能与具身智能——Think with Images</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第6章：自发语言产生与连续token——效率与可控性的折中</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第3章：多层快慢系统的自发分层——事件驱动与增量慢系统</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第8章：安全体系——不妥协的边界、冗余与TTC容错</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第9章：交互体验——主观安心感、舒适度与情绪价值</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第10章：Top 10核心业务场景——端到端拆解与设计模板</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第11章：评测与数据闭环——离线、仿真、在线与回归</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter12.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">第12章：工程落地与成本——省钱地可靠运行（算力/延迟/风险）</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <p>（交流可以用英文，所有文档中文）</p>
+<h2 id="_1">项目背景</h2>
+<p>多层快慢系统自发分层（区分于之前大小脑快慢系统的手工分层。比如如果让慢系统的计算变成 incremental（每次不计算全部，则也可以与快系统同频计算。好处是慢系统能有更 fresh 的信息，并与快系统更对齐。比如人类，高层也是人，但会看 summary 决定是否介入（会慎重），而执行层则是快系统））、统一多模文档智能和具身智能（利用这两个大体量数据的互补特性：多模文档智能的思维链相关成熟，具身智能的物理真实照片视频多（但思维属性弱，缺乏对细微需求调整就行可预测可控响应的能力），来达成在物理真实视觉上的多模思维链能力（think with images, 这些 images 既可以是物理真实照片视频，也可以是 svg/icon 一样的符号化图））、以自发语言产生（针对人类语言低效（token 多），但是有数据支撑的优缺点，通过将离散语言 token 压缩成连续 token，来实现保留人类语言数据的支撑力，同时提升思维效率的 best-of-both-world 效果），面向驾舱一体化为应用（我们提出舱驾一体的 VLVCA (由 vision-language-expert（VLA） + vision-concept-action expert (VCA) 组成)范式。在该范式下，vision-language-expert 与人类的舱内对话，会规划驾驶路线（相当于 claude-code / gemini-cli 的 /plan 规划阶段），然后由驾驶部分（vision-concept-action expert）去进行高频的执行（这里能用 concept（比如 sentence-level embedding 就是 concept））。vision-language-expert 会定期和在关键结点，对 vision-concept-action expert 进行确认/反馈/修正。）
+注：我们其实不希望慢系统和快系统是固定频率比，而是按慢系统处理事件(长程看相对稀疏，但短程仍可能密集。相当于眼睛在看视野，如果是直道则事件少，如果是拐弯或者拥挤则需要高 arousal 来快速反应（长程看还是频率不高，所以仍然是慢系统）)，快系统处理持续监视控制闭环（就像手把着方向盘，即使没必要动作，也要过一下来确认）</p>
+<p>下一代理解生成一体原生多模模型和智能体”最关键的KPI 是安全省钱地完成用户任务(以“模糊”可变的需求满足为中心。“模糊”指用户想吃饭这一点，并不指明一定要去哪家饭店，如果行驶中途发现不易达到，如错过了高速出口，或者语音联络发现不营业，则可以再商量。可变，指用户的具体需求，需求程度，都会随时间而变，也包括有随机事件发生（如高速上小孩可能突然要小便，这样就要求上高速要预先慎重考虑服务区距离和非高速路线的相对优势）)，和主动对用户进行关心帮助。
+细分为安全（第一，不妥协）、效率、TTC（容错），主观安心感（llm-as-judge），舒适度，情绪价值（再想一些）。</p>
+<p>驾舱一体 Agent 的核心业务场景 Top 10是哪些？（例：多因素（路程、和驾驶模型协商电量舒适度）综合下的导航变更、乘客指令（多路指令，潜在有冲突的复杂多条需求）、异常接管协同（vla 对 vca 的干预）、泊车、代客泊车、充电、城市/园区导游、任务执行、robotaxi，代人与路线上潜在目标商家的语音沟通）</p>
+<h2 id="_2">项目目标</h2>
+<p>写一个面向上面主题的中文教程 markdown。
+要包含大量的习题和参考答案（答案默认折叠）。</p>
+<p>文件组织是 index.md + chapter1.md + ...
+不写代码。
+提供 rule-of-thumb。</p>
+<h2 id="_3">章节结构要求</h2>
+<p>每个章节应包含：</p>
+<ol>
+<li><strong>开篇段落</strong>：简要介绍本章内容和学习目标</li>
+<li><strong>文字论述</strong>：以文字论述为主，适当配上ASCII 图说明。</li>
+<li><strong>本章小结</strong>：总结关键概念和公式</li>
+<li><strong>练习题</strong>：
+   - 每章包含6-8道练习题
+   - 50%基础题（帮助熟悉材料）
+   - 50%挑战题（包括开放性思考题）
+   - 每题提供提示（Hint）
+   - 答案默认折叠，不包含代码</li>
+<li><strong>常见陷阱与错误</strong> (Gotchas)：每章包含该主题的常见错误和调试技巧</li>
+</ol>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter12.html" class="nav-link prev">← 第12章：工程落地与成本——省钱地可靠运行（算力/延迟/风险）</a></nav>
+        </main>
+    </div>
+</body>
+</html>
